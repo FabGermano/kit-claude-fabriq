@@ -1,0 +1,16 @@
+{
+  "name": "fabriq-quest-video",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "render": "node remotion/render.mjs",
+    "render:vertical": "node remotion/render.mjs vertical"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.198",
+    "@remotion/renderer": "4.0.198",
+    "remotion": "4.0.198",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
